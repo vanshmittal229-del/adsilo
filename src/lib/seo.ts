@@ -32,4 +32,38 @@ export const homeStructuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type"¶»§q«^
+      "@type": "Organization", "@id": `${SITE_URL}/#organization`,
+      name: "AdSilo", url: `${SITE_URL}/`, email: "hello@adsilo.in",
+      logo: `${SITE_URL}/brand-mark.png`,
+      founder: { "@type": "Person", name: "Vansh Mittal" },
+      areaServed: { "@type": "Country", name: "India" },
+      description: HOME_DESCRIPTION,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog", name: "AdSilo services",
+        itemListElement: services.map(service => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service", "@id": `${SITE_URL}/#${service.id}`,
+            name: service.title, description: service.description,
+            url: `${SITE_URL}/#${service.id}`,
+            provider: { "@id": `${SITE_URL}/#organization` },
+            areaServed: { "@type": "Country", name: "India" },
+          },
+        })),
+      },
+    },
+    {
+      "@type": "WebSite", "@id": `${SITE_URL}/#website`,
+      name: "AdSilo", url: `${SITE_URL}/`, inLanguage: "en-IN",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+    {
+      "@type": "WebPage", "@id": `${SITE_URL}/#webpage`,
+      url: `${SITE_URL}/`, name: HOME_TITLE, description: HOME_DESCRIPTION,
+      inLanguage: "en-IN",
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#organization` },
+      mainEntity: { "@id": `${SITE_URL}/#organization` },
+    },
+  ],
+};
