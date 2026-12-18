@@ -1,23 +1,13 @@
 "use client";
-
 import { useState } from "react";
 import { Reveal } from "@/components/reveal";
 import { situations, type Situation } from "@/lib/site-content";
-
-export function ContactSection({ selected, onSelect, draft, onDraftChange }: { selected: Situation; onSelect: (value: Situation) => void; draft: string; onDraftChange: (value: string) => void }) {
-  const [copied, setCopied] = useState(false);
-  const [switching, setSwitching] = useState(false);
-  const [flow, setFlow] = useState(0);
-  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent("hello@adsilo.in")}&su=${encodeURIComponent(situations[selected].subject)}&body=${encodeURIComponent(draft)}`;
-  const select = (value: Situation) => {
-    if (value === selected) return;
-    setSwitching(true); setFlow((n) => n + 1);
-    onSelect(value);
-    window.setTimeout(() => setSwitching(false), 250);
-  };
-  async function copy() {
-    try { await navigator.clipboard.writeText(draft); setCopied(true); window.setTimeout(() => setCopied(false), 2000); }
-    catch { const el = document.getElementById("contact-message") as HTMLTextAreaElement | null; el?.focus(); el?.select(); setCopied(false); }
-  }
-  return <section className="contact-section section-pad" id="contact" aria-labelledby="contact-title"><div className="site-width contact-grid">
-    <Reveal><p className="eyebrow light">06 / START A CONVERSATION</p><h2 id="contact-title">Tell us whatâ€™s getting in the way.</h2><p className="contact-lea¶»§q«^
+export function ContactSection({selected,onSelect,draft,onDraftChange}:{selected:Situation;onSelect:(value:Situation)=>void;draft:string;onDraftChange:(value:string)=>void}) {
+ const [copied,setCopied]=useState(false);
+ const gmailUrl=`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent("hello@adsilo.in")}&su=${encodeURIComponent(situations[selected].subject)}&body=${encodeURIComponent(draft)}`;
+ async function copy(){try{await navigator.clipboard.writeText(draft);setCopied(true);window.setTimeout(()=>setCopied(false),2000);}catch{const el=document.getElementById("contact-message") as HTMLTextAreaElement|null;el?.focus();el?.select();}}
+ return <section className="contact-section section-pad" id="contact" aria-labelledby="contact-title"><div className="site-width contact-grid">
+ <Reveal><p className="eyebrow light">05 / START A CONVERSATION</p><h2 id="contact-title">Tell us whatâ€™s getting in the way.</h2><p className="contact-lead">A few lines are enough to begin. Weâ€™ll read what you send and take the conversation from there.</p><div className="contact-aside">No detailed brief needed. Share the situation as you see it.</div></Reveal>
+ <Reveal delay={120}><div className="contact-card"><p className="small-label">WHAT BRINGS YOU HERE?</p><div className="contact-options" role="group" aria-label="Choose your situation">{(Object.keys(situations) as Situation[]).map(value=><button key={value} type="button" aria-pressed={selected===value} className={selected===value?"contact-choice active":"contact-choice"} onClick={()=>onSelect(value)}>{situations[value].label}</button>)}</div><label className="small-label" htmlFor="contact-message">YOUR MESSAGE</label><textarea id="contact-message" maxLength={1600} className="contact-message" value={draft} onChange={e=>onDraftChange(e.target.value)} /><div className="contact-actions"><a className="button dark" href={gmailUrl} target="_blank" rel="noopener noreferrer">Open Gmail with this message</a><button className="copy-action" type="button" onClick={copy}>{copied?"Copied":"Copy message"}</button></div><p className="draft-help">Review the prefilled draft before sending. Or email <a href="mailto:hello@adsilo.in">hello@adsilo.in</a>.</p></div></Reveal>
+ </div></section>;
+}
