@@ -3,8 +3,8 @@ import { services } from "@/lib/site-content";
 
 // Verified live: https://adsilo.in/ permanently redirects to this origin.
 export const SITE_URL = "https://www.adsilo.in";
-export const HOME_TITLE = "AI Consulting, Software & Automation in India | AdSilo";
-export const HOME_DESCRIPTION = "AdSilo helps businesses in India with AI consulting, custom software, SaaS, automation and website development. Tell us what’s getting in the way.";
+export const HOME_TITLE = "AI Consulting & Automation Services in India | AdSilo";
+export const HOME_DESCRIPTION = "AdSilo helps Indian businesses identify practical AI use cases, automate workflows, and build custom software and SaaS products. Start with the problem.";
 
 // A production-mode local build is still a preview unless explicitly enabled.
 // Vercel's preview/development value always wins over the local override.
