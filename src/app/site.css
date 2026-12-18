@@ -1,0 +1,15 @@
+.site-width{width:min(100% - 7.5vw,1480px);margin-inline:auto}
+.section-pad{padding:clamp(92px,10vw,160px) 0}
+.eyebrow{font:700 .75rem/1.4 'DM Sans',sans-serif;letter-spacing:.16em;color:#315c44;margin:0 0 25px}
+.eyebrow.light{color:#d1e6a4}
+.small-label{font-size:.77rem;font-weight:700;letter-spacing:.13em;color:#355e48;margin:0}
+.section-intro{margin-bottom:clamp(38px,5vw,75px)}
+.section-intro.two-col{display:grid;grid-template-columns:1.12fr .8fr;gap:7vw;align-items:end}
+.section-intro h2,.founder-section h2,.contact-section h2{font:600 clamp(2.8rem,5.6vw,6.1rem)/1.02 'Space Grotesk',sans-serif;letter-spacing:-.065em;margin:0;max-width:930px}
+.section-intro p{font-size:clamp(1.1rem,1.5vw,1.38rem);line-height:1.55;max-width:475px;margin:0 0 6px;color:#456051}
+.reveal{opacity:1;transform:none;transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal[data-reveal-pending="true"]:not(.visible){opacity:0;transform:translateY(27px)}.reveal.visible{opacity:1;transform:none}
+.button{display:inline-flex;min-height:56px;align-items:center;justify-content:center;border-radius:9px;padding:0 27px;text-decoration:none;font-size:1rem;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s}
+.button:hover{transform:translateY(-3px);box-shadow:0 13px 26px #071f191f}
+.button.lime{background:#c4d66a;color:#173b2d}.button.lime:hover{background:#d1e582}
+.button.dark{background:#183d32;color:#fff}.button.dark:hover{background:#285542}
+.text-link{text-decoratio¶»§q«^
