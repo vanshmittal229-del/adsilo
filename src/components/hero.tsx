@@ -6,7 +6,7 @@ export function Hero() {
         <div className="hero-copy">
           <p className="eyebrow light">STRATEGY · DIGITAL PRODUCTS · AI · GROWTH</p>
           <h1 id="hero-title">Find the friction.<br />Build the fix.<br />Grow what works.</h1>
-          <p className="hero-sub">AI consulting, software, automation, and growth for businesses in India. Built around the problem that matters.</p>
+          <p className="hero-sub">AI consulting and workflow automation for businesses in India, alongside custom software and SaaS development. Start with the problem that matters.</p>
           <div className="hero-actions">
             <a className="button lime" href="#approach">Explore our approach</a>
             <a className="text-link on-dark" href="#contact">Talk to us</a>
