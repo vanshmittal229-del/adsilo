@@ -1,7 +1,0 @@
-export const faqs = [
-  { question: "What does AdSilo do?", topic: "STRATEGY", answer: "AdSilo helps businesses identify useful opportunities, build digital products and introduce AI into their operations. Our work includes AI consulting, automation, custom software, websites, brand strategy and growth marketing." },
-  { question: "How do I know where AI can help my business?", topic: "AI ADOPTION", answer: "You do not need to know before contacting us. We study how your business currently works, find the areas causing delays or unnecessary effort, and recommend where AI would provide practical value." },
-  { question: "Do you only work on AI projects?", topic: "OUR APPROACH", answer: "No. We work across strategy, software, websites, branding and marketing. AI is used when it improves the solution, not simply because it is available." },
-  { question: "Do you build custom solutions or use existing tools?", topic: "CUSTOM SOLUTIONS", answer: "Both. We may connect reliable existing tools, build a custom system or combine the two. The decision depends on your workflow, budget, data and long-term requirements." },
-  { question: "Can AdSilo work with our existing website and systems?", topic: "INTEGRATION", answer: "Yes. We can improve or connect your current systems when they are suitable. If something needs to be rebuilt, we will explain the reason before recommending it." },
-  { question: "How long does a project take?", topic: "TIMELINE", answer: "A focused strategy or automat¶»§q«^
